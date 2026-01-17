@@ -50,7 +50,7 @@
     "zustand": "^4.4.1"
   },
   "scripts": {
-    "server": "node server",
+    "server": "node server/server.js",
     "start": "npm-run-all --parallel server client ",
     "dev": "npm-run-all --parallel server client",
     "client": "react-scripts start",
@@ -58,6 +58,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
+  "proxy": "http://localhost:5000",
   "eslintConfig": {
     "extends": [
       "react-app",
